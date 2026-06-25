@@ -1,0 +1,6 @@
+{
+  "Name": "REF_Invoice_Processing_Bot",
+  "ProjectType": "Process",
+  "Description": "Robotic Enterprise Framework_Invoice_Processing_Bot",
+  "MainFile": "Main.xaml"
+}

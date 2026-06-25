@@ -1,0 +1,15 @@
+{
+  "Value": {
+    "Framework/Process.xaml": [
+      {
+        "IsEnabled": true,
+        "Annotation": null,
+        "Id": "4f8115a0-8bb4-4a6d-b813-770125a92908",
+        "ActivityIdRef": "Sequence_2",
+        "ActivityId": "1.3355",
+        "ActivityName": "Sequence - Validate Queue Item",
+        "IsTransient": false
+      }
+    ]
+  }
+}
